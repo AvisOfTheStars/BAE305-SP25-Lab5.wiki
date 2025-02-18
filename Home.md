@@ -1,0 +1,90 @@
+
+# Lab Report 3: Transistors as Switches
+
+* Benjamin Lin
+* Avis Chen
+
+  03/03/2025
+
+# Lab Summary
+
+# Methods/Tests: 
+
+_Objective: _
+
+This lab will require the following equipment:
+* 
+
+## Part 1: 
+
+
+### Step 1) 
+
+### Step 2) 
+
+
+![]()
+
+_Figure 1: _
+
+
+
+### Step 3) 
+
+### Step 4) 
+
+
+
+## Part 2: 
+
+### Step 1) 
+
+### Step 2)
+
+### Step 3) 
+
+
+### Step 4)
+
+
+# Results: 
+
+## Section 1: 
+
+_Table 1. Real Values of the Resistors as Measured with DMM_
+| Resistor Nominal Value (Ω) | Measured Value (Ω) |
+| :-----: | :-----: |
+|  |  |
+|  |  |
+|  |  |
+
+_Table 2. _
+|  |  |  |
+| ---- | :----: | :----: |
+|  |  |  |
+
+
+# Discussion: 
+## Discussion Question 1:
+**Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.
+
+    a. What is the value of your delay now?
+
+    b. What field may this “persistence of vision” play a greater role in?
+
+    c. Discuss this further in your lab report.**
+
+## **Discussion Question 2:
+    a. What is the difference between an analog and a digital signal?
+    b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
+    c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?**
+    
+    
+## **Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
+
+
+
+## **Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
+
+
+# Conclusion: 
