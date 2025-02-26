@@ -4,7 +4,7 @@
 * Benjamin Lin
 * Avis Chen
 
-  03/03/2025
+  03/05/2025
 
 # Lab Summary
 
@@ -13,7 +13,17 @@
 _Objective: _
 
 This lab will require the following equipment:
-* 
+
+* A 330Ω resistor
+* An oscilloscope
+* A Computer running Arduino IDE
+* SparkFun Inventor’s kit including:
+    * RedBoard
+    * Photoresistor
+    * An LED
+    * A 10 kΩ potentiometers
+    * A momentary button
+    * Resistors: 10 kΩ
 
 ## Part 1: 
 
