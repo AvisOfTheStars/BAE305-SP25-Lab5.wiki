@@ -30,6 +30,8 @@ This lab will require the following equipment:
 
 ### Step 1) 
 
+For our initial circuit, we will utilize several base codes from ArduinoIDE to control an LED and read analog pinouts.
+
 ```c++
 
 // the setup function runs once when you press reset or power the board
@@ -49,6 +51,24 @@ void loop() {
 
 ### Step 2) 
 
+For this step, we will append the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
+
+```c++
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);        // delay in between reads for stability
+}
+```
 
 ![]()
 
