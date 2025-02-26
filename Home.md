@@ -125,6 +125,10 @@ For this section, the minimum analog value that we measured was 258, and the max
 
 Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is covered, but turn off when ambient light is sensed.
 
+### Part 4
+
+For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
+
 # Discussion: 
 ## Discussion Question 1:
 **Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.
