@@ -78,11 +78,16 @@ _Figure 1:_
 
 ## Section 1: 
 
+### Resistor Values
 _Table 1. Real Values of the Resistors as Measured with DMM_
 | Resistor Nominal Value (Ω) | Measured Value (Ω) | In tolerance? (+-5%) |
 | :-----: | :-----: | :-----: |
 | 330 | 325.2 | Y |
 | 10,000 | 10,050 | Y |
+
+### Part 1
+
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was Xms.
 
 # Discussion: 
 ## Discussion Question 1:
