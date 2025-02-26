@@ -123,7 +123,7 @@ Added potentiometer
 
 For this section, the minimum analog value that we measured was 258, and the maximum 930
 
-Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger when photoresistor is covered, but will not when ambient light is sensed.
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is covered, but turn off when ambient light is sensed.
 
 # Discussion: 
 ## Discussion Question 1:
