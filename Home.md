@@ -91,9 +91,9 @@ In the initial setup of the lab, we used the blink code from Arduino IDE listed 
 
 ```c++
   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
-  delay(10);                       // wait for a second
+  delay(12);                       // wait for a second
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
-  delay(10);                       // wait for a second
+  delay(12);                       // wait for a second
 ```
 
 # Discussion: 
