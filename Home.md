@@ -10,7 +10,7 @@
 
 # Methods/Tests: 
 
-_Objective: _
+_Objective: Familiarize yourself with the Arduino IDE and Red Board (Arduino UNO)._
 
 This lab will require the following equipment:
 
@@ -35,7 +35,7 @@ This lab will require the following equipment:
 
 ![]()
 
-_Figure 1: _
+_Figure 1:_
 
 
 
@@ -66,12 +66,6 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 | :-----: | :-----: | :-----: |
 | 330 | 325.2 | Y |
 | 10,000 | 10,050 | Y |
-
-_Table 2. _
-|  |  |  |
-| ---- | :----: | :----: |
-|  |  |  |
-
 
 # Discussion: 
 ## Discussion Question 1:
