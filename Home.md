@@ -49,7 +49,9 @@ void loop() {
 }
 ```
 
-### Step 2) 
+Make initial circuit diagram
+
+## Part 2: 
 
 For this step, we will append the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
 
@@ -69,6 +71,7 @@ void loop() {
   delay(1);        // delay in between reads for stability
 }
 ```
+Make appended circuit diagram, include code
 
 ![]()
 
@@ -76,23 +79,13 @@ _Figure 1:_
 
 
 
-### Step 3) 
+## Part 3:
 
-### Step 4) 
+Make another appended diagram, include code
 
+## Part 4:
 
-
-## Part 2: 
-
-### Step 1) 
-
-### Step 2)
-
-### Step 3) 
-
-
-### Step 4)
-
+Final circuit diagram, code, and explain PWM
 
 # Results: 
 
@@ -115,6 +108,7 @@ In the initial setup of the lab, we used the blink code from Arduino IDE listed 
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
   delay(10);                       // wait for a second
 ```
+
 ### Part 2
 
 Added potentiometer
