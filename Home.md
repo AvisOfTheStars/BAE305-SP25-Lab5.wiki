@@ -62,11 +62,10 @@ _Figure 1: _
 ## Section 1: 
 
 _Table 1. Real Values of the Resistors as Measured with DMM_
-| Resistor Nominal Value (Ω) | Measured Value (Ω) |
-| :-----: | :-----: |
-|  |  |
-|  |  |
-|  |  |
+| Resistor Nominal Value (Ω) | Measured Value (Ω) | In tolerance? (+-5%) |
+| :-----: | :-----: | :-----: |
+| 330 | 325.2 | Y |
+| 10,000 | 10,050 | Y |
 
 _Table 2. _
 |  |  |  |
