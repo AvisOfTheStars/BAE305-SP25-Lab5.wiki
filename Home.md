@@ -115,6 +115,15 @@ In the initial setup of the lab, we used the blink code from Arduino IDE listed 
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
   delay(10);                       // wait for a second
 ```
+### Part 2
+
+Added potentiometer
+
+### Part 3
+
+For this section, the minimum analog value that we measured was 258, and the maximum 930
+
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger when photoresistor is covered, but will not when ambient light is sensed.
 
 # Discussion: 
 ## Discussion Question 1:
