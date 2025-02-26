@@ -87,7 +87,14 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 
 ### Part 1
 
-In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was Xms.
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was Xms. The shortest delay code we used is copied below.
+
+```c++
+  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(12);                       // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  delay(12);                       // wait for a second
+```
 
 # Discussion: 
 ## Discussion Question 1:
