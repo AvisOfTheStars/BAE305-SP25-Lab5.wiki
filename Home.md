@@ -149,3 +149,12 @@ Using this, we constructed an if-else statement to only turn on the LED when the
 
 
 # Conclusion: 
+
+•	Include a schematic and/or diagram as built of any electronic circuit or mechanical system produced in the laboratory exercise.
+
+•	Include a description of procedures and challenges in the implementation.
+
+•	Include properly presented records of the data collected. This could include pictures, graphs, or tables.
+
+•	Include a discussion of results.
+
