@@ -1,5 +1,5 @@
 
-# Lab Report 3: Transistors as Switches
+# Lab Report 5: Microcontrollers
 
 * Benjamin Lin
 * Avis Chen
@@ -7,6 +7,8 @@
   03/05/2025
 
 # Lab Summary
+
+Fill out about wiring microcontrollers, experimenting with PWM and code, and how delays impacted refresh rate. Also include something about specifically photoresistors and if/else statements.
 
 # Methods/Tests: 
 
