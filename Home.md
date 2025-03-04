@@ -71,6 +71,7 @@ void loop() {
   delay(1);        // delay in between reads for stability
 }
 ```
+
 Make appended circuit diagram, include code
 
 ![]()
@@ -83,9 +84,40 @@ _Figure 1:_
 
 Make another appended diagram, include code
 
+In part 3 the following modifications were made to the circuit:
+
+
+In addition, the code from part 2 was modified to toggle the LED on or off depending on the lighting conditions monitored by the photoresistor. If the photoresistor was in a dark environment (low voltage at pin 0, high resistance) the LED would be turned on. Otherwise, it would not be powered. See the code block below for the exact implementation.
+
+```c++
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+  
+  // Turns on the LED only when it is dark
+  if (sensorValue < 750)
+    digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  else
+    digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+```
+
+
 ## Part 4:
 
 Final circuit diagram, code, and explain PWM
+
+Returning to the potentiometer circuit from part 2, we 
+
+Since the range of possible pin readings (0-1023, 1 byte and 2 bits) was much larger than the range of valid PWM values (0-255, 1 byte), we scaled down the pin reading with a map to avoid overflow. 
+
+```c++
+  // Illuminates the LED based on the (scaled) sensor input
+  sensorValue = map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(6, sensorValue);
+```
+
 
 # Results: 
 
