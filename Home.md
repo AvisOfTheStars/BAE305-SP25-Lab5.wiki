@@ -156,7 +156,7 @@ Using this, we constructed an if-else statement to only turn on the LED when the
 For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
 
 # Discussion: 
-## Discussion Question 1:
+### Discussion Question 1:
 **Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.
 
     a. What is the value of your delay now?
@@ -165,17 +165,23 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 
     c. Discuss this further in your lab report.**
 
-## **Discussion Question 2:
+### Discussion Question 2:
     a. What is the difference between an analog and a digital signal?
+
+An analog signal encapsulates an infinite range of values whereas a digital signal only communicates a binary state, on or off. The difference can be likened that digital represents the numbers zero and one whereas an analog signal is the space on the number line between zero and one inclusive.
+
     b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
-    c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?**
+
+Real life examples of measurements that would best be described by an analog signal include temperature, position, color, or anything else with fractional values. Binary signals are best used for anything that resembles a switch, either on or off. 
+
+    c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
     
     
-## **Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
+### **Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
 
 
 
-## **Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
+### **Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
 
 
 # Conclusion: 
