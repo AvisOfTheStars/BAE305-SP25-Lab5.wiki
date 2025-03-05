@@ -134,7 +134,7 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 
 ### Part 1
 
-In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was Xms. The shortest delay code edited is copied below.
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 10ms. The shortest delay code edited is copied below.
 
 ```c++
   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
@@ -151,7 +151,7 @@ Added potentiometer
 
 For this section, the minimum analog value that we measured was 258, and the maximum 930
 
-Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is covered, but turn off when ambient light is sensed.
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor.
 
 ### Part 4
 
@@ -170,21 +170,23 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 ### Discussion Question 2:
     a. What is the difference between an analog and a digital signal?
 
-An analog signal encapsulates an infinite range of values whereas a digital signal only communicates a binary state, on or off. The difference can be likened that digital represents the numbers zero and one whereas an analog signal is the space on the number line between zero and one inclusive.
+An analog signal encapsulates an infinite range of values whereas a digital signal only communicates a binary state, on or off. The difference can be likened that digital represents the numbers zero and one whereas an analog signal is the space on the number line between zero and one inclusive. 
 
     b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
 
-Real life examples of measurements that would best be described by an analog signal include temperature, position, color, or anything else with fractional values. Binary signals are best used for anything that resembles a switch, either on or off. 
+Real life examples of measurements that would best be described by an analog signal include temperature, position, color, or anything else with fractional or continuous values. Digital signals are best used for anything that resembles a switch, either on or off. 
 
     c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
-    
+
+As the length of each blink increases, the refresh rate of the program decreases. This is because the program is single-threaded, the program cannot progress to the next cycle of the loop until the current one finishes, which means waiting for a delay equal to the sensor value twice (LED on and LED off). Moving the potentiometer while the LED is currently blinking does not impact the refresh rate until the next cycle of the loop.
     
 ### **Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
 
-
+The LED responds to changes in lighting conditions effectively immediately. While there is a delay of at least 1 millisecond due to the structure of the loop, physical constraints of the circuit board/components, and computation time, we were not able to notice the delay. For the intents of human perception, the response was instant. 
 
 ### **Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
 
+Rotating the potentiometer changed the width of the signal on the oscilloscope and increased the brightness of the LED proportionally, with longer on times corresponding to a brighter LED. [add more here, max and min if we recorded/photo-ed it]
 
 # Conclusion: 
 
