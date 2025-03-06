@@ -187,7 +187,7 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 
 # Discussion: 
 ## Discussion Question 1:
-**Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.
+**Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.**
 
 ### a. What is the value of your delay now?
 
