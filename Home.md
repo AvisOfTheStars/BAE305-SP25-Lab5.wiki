@@ -131,11 +131,13 @@ In addition to the circuit, the code from Part 2 was modified to toggle the LED 
 
 ### Step 1) Final Circuit
 
+For our last section, we will use the same circuit from Part 2 *EXCEPT* we will switch the digital pin input from pin 13 to pin 6. This is to utilize the PWM feature of the pin which will allow LED dimming. 
+
 <p align="center">
-  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%202.png width=75%>
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/39c247978f83e258e1f081851a40809e77ef32e9/Circuit%204.png width=75%>
 </p>
 
-_Image 4: Arduino controlled LED with potentiometer input._
+_Image 4: Arduino controlled LED with potentiometer input and PWM output._
 
 Returning to the potentiometer circuit from part 2, we 
 
