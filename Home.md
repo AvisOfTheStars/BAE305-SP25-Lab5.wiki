@@ -131,7 +131,7 @@ In addition to the circuit, the code from Part 2 was modified to toggle the LED 
 
 ### Step 1) Final Circuit
 
-For our last section, we will use the same circuit from Part 2 *EXCEPT* we will switch the digital pin input from pin 13 to pin 6. This is to utilize the PWM feature of the pin which will allow LED dimming. 
+For our last section, we will use the same circuit from Part 2 **EXCEPT** we will switch the digital pin input from pin 13 to pin 6. This is to utilize the PWM feature of the pin which will allow LED dimming. 
 
 <p align="center">
   <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/39c247978f83e258e1f081851a40809e77ef32e9/Circuit%204.png width=75%>
@@ -139,16 +139,15 @@ For our last section, we will use the same circuit from Part 2 *EXCEPT* we will 
 
 _Image 4: Arduino controlled LED with potentiometer input and PWM output._
 
-Returning to the potentiometer circuit from part 2, we 
+### Step 2) Final code
 
-Since the range of possible pin readings (0-1023, 1 byte and 2 bits) was much larger than the range of valid PWM values (0-255, 1 byte), we scaled down the pin reading with a map to avoid overflow. 
+Since the range of possible pin readings (0-1023, 1 byte and 2 bits) was much larger than the range of valid PWM values (0-255, 1 byte), we scaled down the pin reading with a map to avoid overflow.
 
 ```c++
   // Illuminates the LED based on the (scaled) sensor input
   sensorValue = map(sensorValue, 0, 1023, 0, 255);
   analogWrite(6, sensorValue);
 ```
-
 
 # Results: 
 
