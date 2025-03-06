@@ -185,6 +185,18 @@ Using this, we constructed an if-else statement to only turn on the LED when the
 
 For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
 
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Period.jpg width=75%>
+</p>
+
+_Image 5: PWM Period Time._
+
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Duty%20Cycle.jpg width=75%>
+</p>
+
+_Image 6: PWM Duty Cycle._
+
 # Discussion: 
 ## Discussion Question 1:
 **Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated.**
@@ -223,14 +235,6 @@ The LED responds to changes in lighting conditions effectively immediately. Whil
 **Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
 
 Rotating the potentiometer changed the width of the signal on the oscilloscope and increased the brightness of the LED proportionally, with longer on times corresponding to a brighter LED. Our range for the PWM output was 255, meaning the duty cycle could be split into 256 steps (including 0) between 0-100%. 
-
-<p align="center">
-  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Period.jpg width=75%>
-</p>
-
-<p align="center">
-  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Duty%20Cycle.jpg width=75%>
-</p>
 
 # Conclusion: 
 
