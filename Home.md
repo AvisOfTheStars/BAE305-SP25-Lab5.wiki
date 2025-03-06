@@ -68,7 +68,7 @@ During this step, try altering the delay values to the highest value where LED b
 
 ## Part 2: 
 
-### Step 1) New circuit
+### Step 1) Potentiometer circuit
 
 In this step we will add on to our circuit from Part 1 by introducing a potentiometer. This will allow us to further control the LED. Build the following circuit.
 
@@ -76,9 +76,11 @@ In this step we will add on to our circuit from Part 1 by introducing a potentio
   <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%202.png width=75%>
 </p>
 
+_Image 2: Arduino controlled LED with potentiometer input._
 
+### Step 2) Updated code
 
-For this step, we will append the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
+For this step, we will update the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
 
 ```c++
 // the setup routine runs once when you press reset:
@@ -96,15 +98,6 @@ void loop() {
   delay(1);        // delay in between reads for stability
 }
 ```
-
-Make appended circuit diagram, include code
-
-![]()
-
-_Figure 1:_
-
-
-
 ## Part 3:
 
 Make another appended diagram, include code
