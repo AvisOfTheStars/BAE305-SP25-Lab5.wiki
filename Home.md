@@ -68,6 +68,16 @@ During this step, try altering the delay values to the highest value where LED b
 
 ## Part 2: 
 
+### Step 1) New circuit
+
+In this step we will add on to our circuit from Part 1 by introducing a potentiometer. This will allow us to further control the LED. Build the following circuit.
+
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%202.png width=75%>
+</p>
+
+
+
 For this step, we will append the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
 
 ```c++
