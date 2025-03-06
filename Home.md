@@ -206,12 +206,23 @@ Using this, we constructed an if-else statement to only turn on the LED when the
     digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
   else
     digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
-}
 ```
 
 ## Part 4: LED Dimmer Using PWM
 
-For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
+For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light intensity, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
+
+```c++
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+
+  // Illuminates the LED based on the (scaled) sensor input
+  sensorValue = map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(6, sensorValue);
+```
 
 <p align="center">
   <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Period.jpg width=75%>
