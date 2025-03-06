@@ -247,7 +247,9 @@ The highest value of our delay where we could not notice the blinking was a valu
 
 "Persistence of vision" plays a significant role in fields related to entertainment. Cinema, light shows, and firework displays all take advantage of this phenomenon (think of how a performer can "write" or "draw" on the air using a sparkler or flashlight). Entertainment is not the only field that the persistence of vision is relevant for, however. Even fields like ballistics testing or automotive crash testing have to take persistence of vision into account. The only way to observe high speed impacts is to use a high speed camera that records at a higher framerate and fidelity than the human eye. To eliminate the effects of persistence of vision, these high speed cameras record at a speed hundreds of times faster than we can process. 
 
-### c. Discuss this further in your lab report.**
+### c. Discuss this further in your lab report.
+
+In our experiment, persistence of vision played a direct role in combining core concepts from **Discussion Questions 1a and 1b.** This was done through highlighting the limitations of human eye refresh rate with a quantifiable value. Through our experimentation, we observed that 42fps is the max refresh rate of our eyes, which is the same as 42hz. This means that a smooth visual experience for things like videos or games should be above 42fps to be difficult to notice. Additionally, we could create different effects by lowering the refresh rate of the LED to a perceivable value, introducing a discontinuous light cycle. This portion of the discussion helps highlight how core concepts like persistence of vision can be directly applied to benchtop work such as small circuit system designs.
 
 ## Discussion Question 2:
 ### a. What is the difference between an analog and a digital signal?
