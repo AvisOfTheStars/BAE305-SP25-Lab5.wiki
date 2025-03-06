@@ -30,15 +30,21 @@ This lab will require the following equipment:
 ## Part 1: 
 
 
-### Step 1) 
-
-For our initial circuit, we will utilize several base codes from ArduinoIDE to control an LED and read analog pinouts.
+### Step 1) Build the circuit
 
 Our circuit is a simple linear circuit going from a digital pin -> 330 ohm resistor -> LED -> Ground. This follows the schematic provided.
 
 <p align="center">
   <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%201.png width=75%>
 </p>
+
+_Image 1: Part 1 circuit diagram with Arduino controlled LED._
+
+### Step 2) Write code
+
+For our initial part, we will utilize several base codes from ArduinoIDE to control an LED and read analog pinouts.
+
+The circuit is controlled with the following code.
 
 ```c++
 
@@ -56,8 +62,9 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
+### Step 3) Alter delay
 
-Make initial circuit diagram
+During this step, try altering the delay values to the highest value where LED blinking is not observed. This helps represent the maximum time required for the human eye to "refresh."
 
 ## Part 2: 
 
