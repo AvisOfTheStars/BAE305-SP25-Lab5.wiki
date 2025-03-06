@@ -210,11 +210,15 @@ Real life examples of measurements that would best be described by an analog sig
 
 As the length of each blink increases, the refresh rate of the program decreases. This is because the program is single-threaded, the program cannot progress to the next cycle of the loop until the current one finishes, which means waiting for a delay equal to the sensor value twice (LED on and LED off). Moving the potentiometer while the LED is currently blinking does not impact the refresh rate until the next cycle of the loop.
     
-### **Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
+### Discussion Question 3: 
+
+**Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**
 
 The LED responds to changes in lighting conditions effectively immediately. While there is a delay of at least 1 millisecond due to the structure of the loop, physical constraints of the circuit board/components, and computation time, we were not able to notice the delay. For the intents of human perception, the response was instant. 
 
-### **Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
+### Discussion Question 4: 
+
+**Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
 
 Rotating the potentiometer changed the width of the signal on the oscilloscope and increased the brightness of the LED proportionally, with longer on times corresponding to a brighter LED. [add more here, max and min if we recorded/photo-ed it]
 
