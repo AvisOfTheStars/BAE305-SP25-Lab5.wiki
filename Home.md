@@ -107,9 +107,11 @@ In Part 3 we will swap the potentiometer from Part 2 with a Photoresistor in ser
   <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%203.png width=75%>
 </p>
 
-In addition, the code from part 2 was modified to toggle the LED on or off depending on the lighting conditions monitored by the photoresistor. If the photoresistor was in a dark environment (low voltage at pin 0, high resistance) the LED would be turned on. Otherwise, it would not be powered. See the code block below for the exact implementation.
+_Image 3: Photoresistor controlled circuit._
 
 ### Step 2) Updated code
+
+In addition to the circuit, the code from Part 2 was modified to toggle the LED on or off depending on the lighting conditions monitored by the photoresistor. If the photoresistor was in a dark environment (low voltage at pin 0, high resistance) the LED would be turned on. Otherwise, it would not be powered. See the code block below for the exact implementation.
 
 ```c++
   // read the input on analog pin 0:
@@ -125,10 +127,15 @@ In addition, the code from part 2 was modified to toggle the LED on or off depen
     digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
 ```
 
+## Part 4: LED Dimmer Using PWM
 
-## Part 4:
+### Step 1) Final Circuit
 
-Final circuit diagram, code, and explain PWM
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%202.png width=75%>
+</p>
+
+_Image 4: Arduino controlled LED with potentiometer input._
 
 Returning to the potentiometer circuit from part 2, we 
 
