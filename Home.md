@@ -80,7 +80,7 @@ _Image 2: Arduino controlled LED with potentiometer input._
 
 ### Step 2) Updated code
 
-For this step, we will update the following code to our code from Step 1. The final code that our group uses will be shown in the results section.
+For this step, we will update the following code to our code from Step 1 to utilize the new analog pin and potentiometer introduced. The final code will be recorded in results section.
 
 ```c++
 // the setup routine runs once when you press reset:
