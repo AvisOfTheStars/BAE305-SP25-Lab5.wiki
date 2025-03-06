@@ -162,13 +162,13 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 
 ### Part 1
 
-In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 10ms. The shortest delay code edited is copied below.
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. The shortest delay code edited is copied below.
 
 ```c++
   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
-  delay(10);                       // wait for a second
+  delay(12);                       // wait for a second
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
-  delay(10);                       // wait for a second
+  delay(12);                       // wait for a second
 ```
 
 ### Part 2
@@ -191,7 +191,7 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 
 ### a. What is the value of your delay now?
 
-The highest value of our delay where we could not notice the blinking was a value of 12. The delay function uses ms, so the lowest value is 12ms. This works out to be approximately 83 blinks per second. $f = \frac{1000ms}{12\frac{ms}{blink}} = 83.33 \frac{blinks}{s}$
+The highest value of our delay where we could not notice the blinking was a value of 12. The delay function uses ms, so the lowest value is 12ms. Since there are two delays in each blink, the time per blink is 24ms. This works out to be approximately 42 blinks per second. $f = \frac{1000ms}{24\frac{ms}{blink}} = 41.67 \frac{blinks}{s}$
 
 ### b. What field may this “persistence of vision” play a greater role in?
 
