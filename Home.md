@@ -222,7 +222,15 @@ The LED responds to changes in lighting conditions effectively immediately. Whil
 
 **Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**
 
-Rotating the potentiometer changed the width of the signal on the oscilloscope and increased the brightness of the LED proportionally, with longer on times corresponding to a brighter LED. [add more here, max and min if we recorded/photo-ed it]
+Rotating the potentiometer changed the width of the signal on the oscilloscope and increased the brightness of the LED proportionally, with longer on times corresponding to a brighter LED. Our range for the PWM output was 255, meaning the duty cycle could be split into 256 steps (including 0) between 0-100%. 
+
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Period.jpg width=75%>
+</p>
+
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/abf56d8504133a639544aaa8770a3b9f0727e985/Duty%20Cycle.jpg width=75%>
+</p>
 
 # Conclusion: 
 
