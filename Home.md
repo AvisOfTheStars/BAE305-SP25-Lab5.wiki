@@ -7,7 +7,7 @@
 
 # Lab Summary
 
-This lab experiments with fundamental concepts in microcontroller programming and circuit design. We focused on understanding digital and analog signals, coding in C++, and integrating hardware components to produce controllable LED light outputs. We began the lab by making a simple blinking LED, moved on to control the blinking speed with a potentiometer and then a photoresistor, and finally controlled the intensity with a potentiometer. During each section, we directly applied core concepts like refresh rate, signal limitations, and instrumental analysis to relate the theory of our work to observable outcomes. The knowledge gained through this lab will be useful in our sequential labs to create more complex system and coding projects.
+This lab experiments with fundamental concepts in microcontroller programming and circuit design. We focused on understanding digital and analog signals, coding in C++, and integrating hardware components to produce controllable LED light outputs. We began the lab by making a simple blinking LED, moved on to control the blinking speed with a potentiometer and then a photoresistor, and finally controlled the intensity with a potentiometer. During each section, we directly applied core concepts like refresh rate, signal limitations, and instrumental analysis to relate the theory of our work to observable outcomes. The knowledge gained through this lab will be useful in future experiments to develop more complex systems and improve coding proficiency.
 
 # Methods/Tests: 
 
@@ -278,7 +278,7 @@ Rotating the potentiometer changed the width of the signal on the oscilloscope a
 
 # Conclusion: 
 
-This lab introduced fundamental concepts in circuit design, including microcontrollers, C++ programming, and the principles of digital and analog signals. We combined these components to create controllable LED systems and gained hands-on experience in signal processing, including analog input readings, PWM duty cycles, variable updates in looped code, and real-time LED control using sensors.
+This lab explored key principles of circuit design and microcontroller programming, focusing on digital and analog signal processing, C++ coding, and integrating external components. We combined these components to create controllable LED systems and gained hands-on experience in signal processing, including analog input readings, PWM duty cycles, variable updates in looped code, and real-time LED control using sensors.
 
 In programming, we worked with core functions such as setup(), loop(), and if-else statements, applying them to practical scenarios like LED refresh rates and potentiometer-controlled voltage dividers. We also analyzed PWM signals using an oscilloscope, observing how duty cycles influence LED brightness by averaging output voltages.
 
