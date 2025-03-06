@@ -192,7 +192,7 @@ In this part, we appended our analog serial read code into the original blinking
 
 For this section, the minimum analog value that we measured was 258, and the maximum 930
 
-Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 750 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor.
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 750 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor. We also experimented with a value of 500 but it was unreliable. This will have to be altered depending on light environment.
 
 ```c++
   int sensorValue = analogRead(A0);
