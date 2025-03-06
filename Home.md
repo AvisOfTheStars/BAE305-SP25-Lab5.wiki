@@ -7,7 +7,7 @@
 
 # Lab Summary
 
-This lab experiments with fundamental concepts in microcontroller programming and circuit design. We focused on understanding digital and analog signals, coding in C++, and integrating hardware components to produce controllable LED light outputs. We began the lab by making a simple blinking LED, moved on to control the blinking speed with a potentiometer and then a photoresistor, and finally controlled the intensity with a potentiometer. During each section, we directly applied core concepts like refresh rate, signal limitations, and instrumental analysis to relate the theory of our work to observable outcomes. The knowledge gained through this lab will be useful in future experiments to develop more complex systems and improve coding proficiency.
+This lab experiments with fundamental concepts in microcontroller programming and circuit design. We focused on understanding digital and analog signals, coding in C++, and integrating hardware components to produce controllable LED light outputs. We began the lab by making a simple blinking LED, moved on to control the blinking speed with a potentiometer, then a photoresistor, and ended by controlling the intensity with a potentiometer. During each section, we directly applied core concepts like refresh rate, signal limitations, and instrumental analysis to relate the theory of our work to observable outcomes. The knowledge gained through this lab will be useful in future experiments to develop more complex systems and improve our coding proficiency.
 
 # Methods/Tests: 
 
@@ -23,7 +23,6 @@ This lab will require the following equipment:
     * Photoresistor
     * An LED
     * A 10 kΩ potentiometers
-    * A momentary button
     * Resistors: 10 kΩ
 
 **Note:** all final codes will be uploaded under [https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/main/](https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/main/)
@@ -162,13 +161,13 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 
 ## Part 1: Blink LED
 
-In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. At this point, we were unable to tell if the LED was blinking or continuous because human eyes do not "refresh" images that quickly. The shortest delay code edited is copied below.
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. At this point, we were unable to tell if the LED was blinking or continuous because human eyes do not "refresh" images that quickly. Interestingly, looking at the LED through a phone camera displayed the LED blinking at a much slower frequency. The shortest delay code edited is copied below.
 
 ```c++
   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
-  delay(12);                       // wait for a second
+  delay(12);                       // wait for a moment
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
-  delay(12);                       // wait for a second
+  delay(12);                       // wait for a moment
 ```
 
 ## Part 2: Control LED with a Potentiometer
@@ -190,9 +189,9 @@ In this part, we appended our analog serial read code into the original blinking
 
 ## Part 3: Control LED with a Photoresistor
 
-For this section, the minimum analog value that we measured was 258, and the maximum 930
+For this section, the minimum analog value that we measured was 258, and the maximum was 930.
 
-Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 750 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor. We also experimented with a value of 500 but it was unreliable. This will have to be altered depending on light environment.
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 750 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when the photosensor was shaded by an object 1 foot above it but not fully obscured on the sides. We also experimented with a value of 500 but it was unreliable. Under different lighting conditions, the range of values would differ and the threshold for dim light would need to be adjusted.
 
 ```c++
   int sensorValue = analogRead(A0);
@@ -209,7 +208,7 @@ Using this, we constructed an if-else statement to only turn on the LED when the
 
 ## Part 4: LED Dimmer Using PWM
 
-For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light intensity, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
+For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a moderate light intensity, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
 
 ```c++
   // read the input on analog pin 0:
@@ -249,7 +248,7 @@ The highest value of our delay where we could not notice the blinking was a valu
 
 ### c. Discuss this further in your lab report.
 
-In our experiment, persistence of vision played a direct role in combining core concepts from **Discussion Questions 1a and 1b.** This was done through highlighting the limitations of human eye refresh rate with a quantifiable value. Through our experimentation, we observed that 42fps is the max refresh rate of our eyes, which is the same as 42hz. This means that a smooth visual experience for things like videos or games should be above 42fps to be difficult to notice. Additionally, we could create different effects by lowering the refresh rate of the LED to a perceivable value, introducing a discontinuous light cycle. This portion of the discussion helps highlight how core concepts like persistence of vision can be directly applied to benchtop work such as small circuit system designs.
+In our experiment, persistence of vision played a direct role in combining core concepts from **Discussion Questions 1a and 1b.** This was done through highlighting the limitations of human eye refresh rate with a quantifiable value. Through our experimentation, we observed that 42fps is the max refresh rate of our eyes, which is the same as 42hz. This means that a smooth visual experience for things like videos or games should be above 42fps to be difficult to notice. Additionally, we could create different effects by lowering the refresh rate of the LED to a perceivable value, introducing a discontinuous light cycle. This highlights how core concepts like persistence of vision can be directly applied to bench-top work such as small circuit system designs.
 
 ## Discussion Question 2:
 ### a. What is the difference between an analog and a digital signal?
@@ -262,7 +261,7 @@ Real life examples of measurements that would best be described by an analog sig
 
 ### c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
 
-As the length of each blink increases, the refresh rate of the program decreases. This is because the program is single-threaded, the program cannot progress to the next cycle of the loop until the current one finishes, which means waiting for a delay equal to the sensor value twice (LED on and LED off). Moving the potentiometer while the LED is currently blinking does not impact the refresh rate until the next cycle of the loop.
+As the length of each blink increases, the refresh rate of the program decreases. This is because the program is single-threaded, the program cannot progress to the next cycle of the loop until the current one finishes, which means waiting for a delay equal to the sensor value twice (LED on and LED off). Moving the potentiometer while the LED is currently blinking does not impact the refresh rate until the next cycle of the loop. When the potentiometer is set to a high resistance at the start of the loop, measured pin reads a low voltage, resulting in a quick cycle. Thus. lowering the the resistance of the potentiometer increases the cycle time, decreasing the refresh rate and vice versa.   
     
 ## Discussion Question 3: 
 
