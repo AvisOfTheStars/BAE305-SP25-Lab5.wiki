@@ -173,7 +173,22 @@ In the initial setup of the lab, we used the blink code from Arduino IDE listed 
 
 ### Part 2
 
-Added potentiometer
+In this part, we appended our analog serial read code into the original blinking code in a loop. This allowed us to change the blink speed by turning the potentiometer and adjusting the voltage divider reading.
+
+```c++
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+  
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(sensorValue);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(sensorValue);                      // wait for a second
+}
+```
 
 ### Part 3
 
