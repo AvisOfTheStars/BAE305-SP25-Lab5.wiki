@@ -162,7 +162,7 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 | 330 | 325.2 | Y |
 | 10,000 | 10,050 | Y |
 
-### Part 1
+## Part 1: Blink LED
 
 In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. The shortest delay code edited is copied below.
 
@@ -173,7 +173,7 @@ In the initial setup of the lab, we used the blink code from Arduino IDE listed 
   delay(12);                       // wait for a second
 ```
 
-### Part 2
+## Part 2: Control LED with a Potentiometer
 
 In this part, we appended our analog serial read code into the original blinking code in a loop. This allowed us to change the blink speed by turning the potentiometer and adjusting the voltage divider reading.
 
@@ -190,13 +190,13 @@ In this part, we appended our analog serial read code into the original blinking
   delay(sensorValue);                      // wait
 ```
 
-### Part 3
+## Part 3: Control LED with a Photoresistor
 
 For this section, the minimum analog value that we measured was 258, and the maximum 930
 
 Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor.
 
-### Part 4
+## Part 4: LED Dimmer Using PWM
 
 For this final section, we adapted a PWM to supply the LED with power and read the duty cycle and period with an oscilloscope. At a middle light, our period cycle was 1.02ms and our duty cycle was 40% with an "ON" time of 0.404ms or 404us.
 
