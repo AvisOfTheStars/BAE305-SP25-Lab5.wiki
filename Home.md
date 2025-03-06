@@ -153,9 +153,8 @@ Since the range of possible pin readings (0-1023, 1 byte and 2 bits) was much la
 
 # Results: 
 
-## Section 1: 
+## Equipment Precheck: 
 
-### Resistor Values
 _Table 1. Real Values of the Resistors as Measured with DMM_
 | Resistor Nominal Value (Ω) | Measured Value (Ω) | In tolerance? (+-5%) |
 | :-----: | :-----: | :-----: |
@@ -194,7 +193,21 @@ In this part, we appended our analog serial read code into the original blinking
 
 For this section, the minimum analog value that we measured was 258, and the maximum 930
 
-Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 500 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor.
+Using this, we constructed an if-else statement to only turn on the LED when the light was below a certain point. We set this value to be 750 so it would reliably trigger the LED on when photoresistor is obscured from the lights, but turn off when ambient light is sensed. For context, this sensitivity value would reliably activate the LED when casting a shadow using cupped hands 1 foot above the sensor.
+
+```c++
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+  
+  // Turns on the LED only when it is dark
+  if (sensorValue < 750)
+    digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  else
+    digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+}
+```
 
 ## Part 4: LED Dimmer Using PWM
 
