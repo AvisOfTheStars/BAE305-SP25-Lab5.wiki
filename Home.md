@@ -191,7 +191,7 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 
 ### a. What is the value of your delay now?
 
-The highest value of our delay where we could not notice the blinking was a value of 12. The delay function uses ms, so the lowest value is 12ms. This works out to be approximately 83 blinks per second. $f = \frac{1000ms}{12\frac{ms}{blink}}$
+The highest value of our delay where we could not notice the blinking was a value of 12. The delay function uses ms, so the lowest value is 12ms. This works out to be approximately 83 blinks per second. $f = \frac{1000ms}{12\frac{ms}{blink}} = 83.33 \frac{blinks}{s}$
 
 ### b. What field may this “persistence of vision” play a greater role in?
 
