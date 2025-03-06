@@ -27,6 +27,8 @@ This lab will require the following equipment:
     * A momentary button
     * Resistors: 10 kΩ
 
+**Note:** all final codes will be uploaded under [https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/main/](https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/main/)
+
 ## Part 1: Blink LED
 
 ### Step 1) Build the circuit
