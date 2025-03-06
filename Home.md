@@ -37,7 +37,7 @@ For our initial circuit, we will utilize several base codes from ArduinoIDE to c
 Our circuit is a simple linear circuit going from a digital pin -> 330 ohm resistor -> LED -> Ground. This follows the schematic provided.
 
 <p align="center">
-  <img src=(https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%201.png) width=75%>
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%201.png width=75%>
 </p>
 
 ```c++
