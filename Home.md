@@ -27,8 +27,7 @@ This lab will require the following equipment:
     * A momentary button
     * Resistors: 10 kΩ
 
-## Part 1: 
-
+## Part 1: Blink LED
 
 ### Step 1) Build the circuit
 
@@ -66,7 +65,7 @@ void loop() {
 
 During this step, try altering the delay values to the highest value where LED blinking is not observed. This helps represent the maximum time required for the human eye to "refresh."
 
-## Part 2: 
+## Part 2: Control LED with a Potentiometer
 
 ### Step 1) Potentiometer circuit
 
@@ -98,14 +97,19 @@ void loop() {
   delay(1);        // delay in between reads for stability
 }
 ```
-## Part 3:
+## Part 3: Control LED with a Photoresistor
 
-Make another appended diagram, include code
+### Step 1) Photoresistor circuit
 
-In part 3 the following modifications were made to the circuit:
+In Part 3 we will swap the potentiometer from Part 2 with a Photoresistor in series with another resistor. We will then read the varying voltage with a voltage divider to analog pin. This will serve as our input for the system.
 
+<p align="center">
+  <img src=https://github.com/AvisOfTheStars/BAE305-SP25-Lab5/blob/0eb534beeecd5d1ba92d85b96afb013b3313da20/Circuit%203.png width=75%>
+</p>
 
 In addition, the code from part 2 was modified to toggle the LED on or off depending on the lighting conditions monitored by the photoresistor. If the photoresistor was in a dark environment (low voltage at pin 0, high resistance) the LED would be turned on. Otherwise, it would not be powered. See the code block below for the exact implementation.
+
+### Step 2) Updated code
 
 ```c++
   // read the input on analog pin 0:
