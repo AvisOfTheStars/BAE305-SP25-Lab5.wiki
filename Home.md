@@ -1,4 +1,3 @@
-
 # Lab Report 5: Microcontrollers
 
 * Benjamin Lin
@@ -163,7 +162,7 @@ _Table 1. Real Values of the Resistors as Measured with DMM_
 
 ## Part 1: Blink LED
 
-In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. The shortest delay code edited is copied below.
+In the initial setup of the lab, we used the blink code from Arduino IDE listed in the methods section. Then, we adjusted the code manually to make less delay between blinks. We continued to lower this code until our delay value was 12ms. At this point, we were unable to tell if the LED was blinking or continuous because human eyes do not "refresh" images that quickly. The shortest delay code edited is copied below.
 
 ```c++
   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
