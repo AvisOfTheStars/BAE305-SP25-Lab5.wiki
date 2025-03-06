@@ -191,6 +191,8 @@ For this final section, we adapted a PWM to supply the LED with power and read t
 
 ### a. What is the value of your delay now?
 
+The highest value of our delay where we could not notice the blinking was a value of 12. The delay function uses ms, so the lowest value is 12ms. This works out to be approximately 83 blinks per second. $f = \frac{1000ms}{12\frac{ms}{blink}}$
+
 ### b. What field may this “persistence of vision” play a greater role in?
 
 "Persistence of vision" plays a significant role in fields related to entertainment. Cinema, light shows, and firework displays all take advantage of this phenomenon (think of how a performer can "write" or "draw" on the air using a sparkler or flashlight). Entertainment is not the only field that the persistence of vision is relevant for, however. Even fields like ballistics testing or automotive crash testing have to take persistence of vision into account. The only way to observe high speed impacts is to use a high speed camera that records at a higher framerate and fidelity than the human eye. To eliminate the effects of persistence of vision, these high speed cameras record at a speed hundreds of times faster than we can process. 
